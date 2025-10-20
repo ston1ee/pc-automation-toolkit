@@ -1,0 +1,40 @@
+{
+  "name": "pc-automation-toolkit",
+  "version": "1.0.0",
+  "description": "A comprehensive PC automation toolkit featuring auto-clicker, macro recorder/player, and auto-hotkey functionality",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "pkg -t node20-win-x64 index.js --output dist/pc-automation-toolkit.exe",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "auto-clicker",
+    "macro",
+    "automation",
+    "hotkey",
+    "electron",
+    "desktop"
+  ],
+  "author": "ston1ee",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^27.0.0",
+    "robotjs": "^0.6.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "pkg": {
+    "assets": [
+      "assets/**/*",
+      "src/**/*"
+    ],
+    "targets": [
+      "node20-win-x64"
+    ]
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
